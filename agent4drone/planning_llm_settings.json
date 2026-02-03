@@ -1,0 +1,7 @@
+{
+  "provider": "openai",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "model": "qwen3-max",
+  "api_key": "sk-aa5f0e851e95493faef1dfa2ff6f0c6b",
+  "temperature": 0.2
+}

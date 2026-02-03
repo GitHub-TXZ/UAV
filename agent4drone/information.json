@@ -1,0 +1,308 @@
+{
+  "targets": [
+    {
+      "id": "58cc83e0",
+      "name": "Fixed Target 3",
+      "type": "fixed",
+      "position": {
+        "x": 937.0,
+        "y": 419.0,
+        "z": 0.0
+      },
+      "description": "",
+      "velocity": null,
+      "radius": 10.0,
+      "created_at": 1766327750.0022552,
+      "last_updated": 1766327750.0022552,
+      "moving_path": null,
+      "moving_duration": null,
+      "current_path_index": null,
+      "path_direction": null,
+      "time_in_direction": null,
+      "calculated_speed": null,
+      "charge_amount": null,
+      "vertices": null,
+      "is_reached": false,
+      "reached_by": []
+    },
+    {
+      "id": "b07be2bc",
+      "name": "Fixed Target 4",
+      "type": "fixed",
+      "position": {
+        "x": 79.0,
+        "y": 303.0,
+        "z": 0.0
+      },
+      "description": "",
+      "velocity": null,
+      "radius": 10.0,
+      "created_at": 1766327750.003731,
+      "last_updated": 1766327750.003731,
+      "moving_path": null,
+      "moving_duration": null,
+      "current_path_index": null,
+      "path_direction": null,
+      "time_in_direction": null,
+      "calculated_speed": null,
+      "charge_amount": null,
+      "vertices": null,
+      "is_reached": false,
+      "reached_by": []
+    },
+    {
+      "id": "2ec38802",
+      "name": "Fixed Target 8",
+      "type": "fixed",
+      "position": {
+        "x": 192.0,
+        "y": 340.0,
+        "z": 0.0
+      },
+      "description": "",
+      "velocity": null,
+      "radius": 7.0,
+      "created_at": 1766327750.009346,
+      "last_updated": 1766327750.009346,
+      "moving_path": null,
+      "moving_duration": null,
+      "current_path_index": null,
+      "path_direction": null,
+      "time_in_direction": null,
+      "calculated_speed": null,
+      "charge_amount": null,
+      "vertices": null,
+      "is_reached": false,
+      "reached_by": []
+    },
+    {
+      "id": "7ee9ed71",
+      "name": "Fixed Target 10",
+      "type": "fixed",
+      "position": {
+        "x": 218.0,
+        "y": 639.0,
+        "z": 0.0
+      },
+      "description": "",
+      "velocity": null,
+      "radius": 7.0,
+      "created_at": 1766327750.011769,
+      "last_updated": 1766327750.011769,
+      "moving_path": null,
+      "moving_duration": null,
+      "current_path_index": null,
+      "path_direction": null,
+      "time_in_direction": null,
+      "calculated_speed": null,
+      "charge_amount": null,
+      "vertices": null,
+      "is_reached": false,
+      "reached_by": []
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "2b38acd5",
+      "name": "Circle Obstacle 1",
+      "type": "circle",
+      "position": {
+        "x": 438.0,
+        "y": 465.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": 40.0,
+      "vertices": [],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 5026.548245743669,
+      "created_at": 1766327750.019903,
+      "last_updated": 1766327750.019903
+    },
+    {
+      "id": "b6a5ec7c",
+      "name": "Polygon Obstacle 4",
+      "type": "polygon",
+      "position": {
+        "x": 237.0,
+        "y": 555.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": null,
+      "vertices": [
+        {
+          "x": 181.0,
+          "y": 499.0
+        },
+        {
+          "x": 293.0,
+          "y": 499.0
+        },
+        {
+          "x": 293.0,
+          "y": 611.0
+        },
+        {
+          "x": 181.0,
+          "y": 611.0
+        }
+      ],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 12544.0,
+      "created_at": 1766327750.0289862,
+      "last_updated": 1766327750.0289862
+    },
+    {
+      "id": "bb07b327",
+      "name": "Point Obstacle 1",
+      "type": "point",
+      "position": {
+        "x": 609.0,
+        "y": 459.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": 30.0,
+      "vertices": [],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 2827.4333882308138,
+      "created_at": 1766327750.018749,
+      "last_updated": 1766327750.018749
+    },
+    {
+      "id": "845b6b36",
+      "name": "Polygon Obstacle 1",
+      "type": "polygon",
+      "position": {
+        "x": 686.0,
+        "y": 669.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": null,
+      "vertices": [
+        {
+          "x": 611.0,
+          "y": 594.0
+        },
+        {
+          "x": 761.0,
+          "y": 594.0
+        },
+        {
+          "x": 761.0,
+          "y": 744.0
+        },
+        {
+          "x": 611.0,
+          "y": 744.0
+        }
+      ],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 22500.0,
+      "created_at": 1766327750.021056,
+      "last_updated": 1766327750.021056
+    },
+    {
+      "id": "b32c509b",
+      "name": "Polygon Obstacle 3",
+      "type": "polygon",
+      "position": {
+        "x": 691.0,
+        "y": 344.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": null,
+      "vertices": [
+        {
+          "x": 625.0,
+          "y": 278.0
+        },
+        {
+          "x": 757.0,
+          "y": 278.0
+        },
+        {
+          "x": 757.0,
+          "y": 410.0
+        },
+        {
+          "x": 625.0,
+          "y": 410.0
+        }
+      ],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 17424.0,
+      "created_at": 1766327750.027871,
+      "last_updated": 1766327750.027871
+    },
+    {
+      "id": "8603630e",
+      "name": "Polygon Obstacle 2",
+      "type": "polygon",
+      "position": {
+        "x": 312.0,
+        "y": 232.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": null,
+      "vertices": [
+        {
+          "x": 247.0,
+          "y": 167.0
+        },
+        {
+          "x": 377.0,
+          "y": 167.0
+        },
+        {
+          "x": 377.0,
+          "y": 297.0
+        },
+        {
+          "x": 247.0,
+          "y": 297.0
+        }
+      ],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 16900.0,
+      "created_at": 1766327750.023377,
+      "last_updated": 1766327750.023377
+    },
+    {
+      "id": "fa67aa30",
+      "name": "Circle Obstacle 2",
+      "type": "circle",
+      "position": {
+        "x": 431.0,
+        "y": 605.0,
+        "z": 0.0
+      },
+      "description": "",
+      "radius": 55.0,
+      "vertices": [],
+      "width": null,
+      "length": null,
+      "height": 0.0,
+      "area": 9503.317777109125,
+      "created_at": 1766327750.0267,
+      "last_updated": 1766327750.0267
+    }
+  ],
+  "last_updated": "2026-02-02T09:51:53.330920+00:00"
+}
